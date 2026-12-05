@@ -6,6 +6,15 @@
     <description>Meridian updates</description>
     <language>en</language>
     <item>
+      <title>0.6.63</title>
+      <pubDate>Sat, 05 Dec 2026 01:57:08 GMT</pubDate>
+      <sparkle:version>781</sparkle:version>
+      <sparkle:shortVersionString>0.6.63</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Every timed meeting now gets a last-call alert a minute before it starts, with Join for video calls, and new installs keep Meridian's alerts on screen until you dismiss them. The menu bar no longer leads with a multi-day event like an offsite while a real meeting is coming up. Holding ` to switch tabs or E to archive is much lighter on the Mac, and Meridian no longer spins in the background after a quarter hour with a thread open. Meridian now keeps a private local log of UI lag so slowness felt in real use can be measured. In an open message, each name in the to and cc line now shows that person's address on hover and opens their card on click.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The menu bar no longer leads with a day-plus timed event such as an offsite while a real meeting is on or still to come&lt;/li&gt;&lt;li&gt;Every timed meeting now gets a last-call alert 1 minute before it starts, with Join for video calls, on top of its Google Calendar notifications (Settings → General → Alert 1 minute before, on by default; an event set to no notifications in Google and all-day events stay silent, and a Google 1-minute reminder isn&amp;#x27;t doubled). macOS holds it on screen until dismissed when Meridian&amp;#x27;s alerts are set to Persistent&lt;/li&gt;&lt;li&gt;New installs hold Meridian&amp;#x27;s alerts on screen by default&lt;/li&gt;&lt;li&gt;Holding ` or E no longer pegs the main thread&lt;/li&gt;&lt;li&gt;Meridian no longer spins on the open thread&amp;#x27;s agenda date after a quarter hour&lt;/li&gt;&lt;li&gt;Meridian now records UI lag all the time, so lag felt in real use can be measured afterwards&lt;/li&gt;&lt;li&gt;An expanded message&amp;#x27;s &amp;quot;to … · cc …&amp;quot; line now names each recipient on its own&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/baileywickham/meridian-site/releases/download/v0.6.63/Meridian-0.6.63.dmg" type="application/octet-stream" length="19789481" sparkle:edSignature="Lg+6pPXTAhMQNe/9PO1NtHe4YYs1o29xT4E698/EgDO0SaOh3xy2VK20+g5l7mLbD9egoNPnDe4VRlR2zMNvCQ==" />
+    </item>
+    <item>
       <title>0.6.62</title>
       <pubDate>Thu, 19 Nov 2026 23:33:05 GMT</pubDate>
       <sparkle:version>773</sparkle:version>
