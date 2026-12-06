@@ -6,6 +6,15 @@
     <description>Meridian updates</description>
     <language>en</language>
     <item>
+      <title>0.6.64</title>
+      <pubDate>Sun, 06 Dec 2026 02:05:58 GMT</pubDate>
+      <sparkle:version>785</sparkle:version>
+      <sparkle:shortVersionString>0.6.64</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Meridian feels noticeably smoother across Mac and iPhone, with faster mail triage, reader swaps, typing, and 120 Hz calendar swiping, dragging, and scrolling, plus fewer background wakeups. Calendar adds top-edge event resizing, Option-drag duplication, 5-minute Command snapping, live gutter time pills while dragging, vertical scroll-to-event on search and reveal, calmer read-to-edit event popovers, All-Day lane improvements, and inline Month overflow popovers with drag-to-day rescheduling. Mail cleans up the top bar, restores reader scrollbars, anchors recipient autocomplete cleanly under wrapped chips, keeps floating compose from stealing keys when unfocused, adds a G-chord hint pill, and puts in-flight Send Undo ahead of archive toasts. On iPhone, Mail and Calendar gain tactile haptics, Reader adds thumb-zone Snooze and Mark Unread, Compose adds a keyboard attach bar, Search keeps you in place when opening threads or events, and widgets drop uppercase eyebrow labels. This release also fixes dozens of sync, iCloud IMAP, DST, attachment, draft-saving, and push reliability bugs.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Fixes performance, concurrency, sync and correctness issues across core, mail, calendar, tasks, shell, iOS and the push relay&lt;/li&gt;&lt;li&gt;Polishes QoL, tactile feel and keyboard flow across macOS and iOS&lt;/li&gt;&lt;li&gt;Eliminates remaining 120 Hz frame drops, main-thread stalls, and idle wakeups across macOS and iOS&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/baileywickham/meridian-site/releases/download/v0.6.64/Meridian-0.6.64.dmg" type="application/octet-stream" length="20485129" sparkle:edSignature="wMvh1LlJcEimlYAAzavwuiRuIzCw2KKJMUTZjnyJjCjUrep/6nZZFAyhg6BKnhOwYuMlUvybKkg9bupvuUQmBA==" />
+    </item>
+    <item>
       <title>0.6.63</title>
       <pubDate>Sat, 05 Dec 2026 01:57:08 GMT</pubDate>
       <sparkle:version>781</sparkle:version>
