@@ -6,6 +6,15 @@
     <description>Meridian updates</description>
     <language>en</language>
     <item>
+      <title>0.6.65</title>
+      <pubDate>Mon, 07 Dec 2026 20:46:25 GMT</pubDate>
+      <sparkle:version>787</sparkle:version>
+      <sparkle:shortVersionString>0.6.65</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;The menu bar now leads with where you need to be next. Ten minutes into a long block or hold, an event that starts before it ends takes over the menu bar title and card. For back-to-back meetings the next one takes over only in the last ten minutes, so an ordinary meeting still shows its time left. The event you're in moves under Also now and shows when it ends. Declined events never take over.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The menu bar now moves on from the event you&amp;#x27;re in to the one you have to get to next&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/baileywickham/meridian-site/releases/download/v0.6.65/Meridian-0.6.65.dmg" type="application/octet-stream" length="20483760" sparkle:edSignature="qL+W4EspPVlFyGxIbwj/mHYZZ6cw6NKnZAeW7Z0ulxshPIJaDj7nqRC1o4QLslBqfUZuy8SL+xPegWpbCKzCBw==" />
+    </item>
+    <item>
       <title>0.6.64</title>
       <pubDate>Sun, 06 Dec 2026 02:05:58 GMT</pubDate>
       <sparkle:version>785</sparkle:version>
