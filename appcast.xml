@@ -6,6 +6,15 @@
     <description>Meridian updates</description>
     <language>en</language>
     <item>
+      <title>0.6.66</title>
+      <pubDate>Thu, 17 Dec 2026 22:27:10 GMT</pubDate>
+      <sparkle:version>790</sparkle:version>
+      <sparkle:shortVersionString>0.6.66</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;The inbox now shows a one-line daily brief. Click Today or press ⇧T for the full rundown without losing your place. Switching between Mail and Calendar is faster, long conversations reveal the message you jump to, and newsletters reopen more smoothly in dark mode. Calendar shows the right time across daylight saving changes and counts only visible all-day events. Mail notifications also recover more reliably after a restart.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The push relay answers /healthz straight away after a restart&lt;/li&gt;&lt;li&gt;Mail and Calendar switch faster on return visits, the inbox makes room for conversations with a one-line brief, dark newsletters keep their measured views and long threads reveal the message you navigate to, while week jumps skip intermediate layouts, calendar labels and overflow follow the visible dates, agenda previews snap to the drop time and dismissed grids and palettes release their handlers&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/baileywickham/meridian-site/releases/download/v0.6.66/Meridian-0.6.66.dmg" type="application/octet-stream" length="20550276" sparkle:edSignature="joCPTTbS7kFs/OhhojhPbUX8Bj+TYAZYPBXK67G3jaJVhmyopmFOXUsq6aHQfr/q20X6oCaVYwSxm8PNXMRKAQ==" />
+    </item>
+    <item>
       <title>0.6.65</title>
       <pubDate>Mon, 07 Dec 2026 20:46:25 GMT</pubDate>
       <sparkle:version>787</sparkle:version>
